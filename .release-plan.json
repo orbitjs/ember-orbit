@@ -1,18 +1,8 @@
 {
   "solution": {
     "ember-orbit": {
-      "impact": "major",
-      "oldVersion": "0.19.3",
-      "newVersion": "0.20.0",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "major",
-          "reason": "Appears in changelog section :boom: Breaking Change"
-        }
-      ],
-      "pkgJSONPath": "./package.json"
+      "oldVersion": "0.20.0"
     }
   },
-  "description": "## Release (2025-10-14)\n\n* ember-orbit 0.20.0 (major)\n\n#### :boom: Breaking Change\n* `ember-orbit`\n  * [#443](https://github.com/orbitjs/ember-orbit/pull/443) Switch from `orbitRegistry` import to `getOrbitRegistry` ([@RobbieTheWagner](https://github.com/RobbieTheWagner))\n\n#### Committers: 1\n- Robbie Wagner ([@RobbieTheWagner](https://github.com/RobbieTheWagner))\n"
+  "description": "\n\n\n\n"
 }
